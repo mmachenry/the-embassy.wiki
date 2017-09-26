@@ -1,5 +1,9 @@
 I will transcribe the notes from my notebook later tonight.
 
+Bring and gift saline nasal spray.
+
+Make a better tent cooling situation.
+
 Fun projects:
 
 * block-programmable LED array
