@@ -64,4 +64,3 @@ Fun projects:
 * Draw up an organization floor plan for the container and have space for all the new plywood and flat pack stuff.
 * Make those deep playa tech sofas that we saw at Skinny Kitty
 * Remember a fire extinguisher.
-* 
