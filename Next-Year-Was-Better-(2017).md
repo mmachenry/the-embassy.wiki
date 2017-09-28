@@ -11,7 +11,7 @@ Fun projects:
 * make a year-round blog called "Burning Man Stories". We could run an ongoing event where people write about an experience they had and also take submissions online and we just post stories.
 * art car you program to make whatever image you want on the side, like a pacman to follow around the ghost art cars, or a toothbrush to follow around the chattering teeth car
 
-
+Notes written by Magneato in his notebook during the burn:
 * Rent an Ikea for a Burn
 * Hand-crafted artisanal water molecules
 * Remember enough propane next time
