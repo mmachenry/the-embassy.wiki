@@ -2,9 +2,9 @@ I've told at least some of you I'd send a list of must-bring things for packing.
 
 Absolutely necessary. Do not come without this stuff or you'll spend your first day looking for one to borrow.
 
-1) A way to carry water. A water bottle will do. Klean Cantean or Nalgene are popular. Camelbak back packs are also popular. I actually have both a Camelbak and a Klean bottle for flexibility.
+1) **A way to carry water**. A water bottle will do. Klean Cantean or Nalgene are popular. Camelbak back packs are also popular. I actually have both a Camelbak and a Klean bottle for flexibility.
 
-2) Goggles to cover your eyes in a dust storm. They need to seal to your face so as to not let dust in. People wear ski goggles. Motor cycle goggles. Aviator goggles. There are lots of choices. Some look amazing and fun. Clear or non-tinted ones are good for dust storms at night.
+2) Goggles to cover your eyes in a dust storm. They need to seal to your face so as to not let dust in. People wear ski goggles. Motorcycle goggles. Aviator goggles. There are lots of choices. Some look amazing and fun. Clear or non-tinted ones are good for dust storms at night.
 
 3) Mouth protection for a dust storm. A bandana will do alright. Surgical masks are good too. I like UV protective head buffs because they are super comfy. They are thin so I double them up for really strong storms. Shove a bandana inside it and no dust gets in.
 
@@ -48,6 +48,8 @@ Absolutely necessary. Do not come without this stuff or you'll spend your first 
 11) Saline nasal spray — your nose can get extremely dry and sometimes bloody — take care of it!
 
 12) Earplugs — it can be super loud at night when you're trying to sleep.
+
+13) Lots of moisturizer — it's a desert. It's dry.
 
 ------------------------------------------------------------------------
 We provide you with...
