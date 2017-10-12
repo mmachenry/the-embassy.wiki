@@ -47,6 +47,8 @@ Absolutely necessary. Do not come without this stuff or you'll spend your first 
 
 11) Saline nasal spray — your nose can get extremely dry and sometimes bloody — take care of it!
 
+12) Earplugs — it can be super loud at night when you're trying to sleep.
+
 ------------------------------------------------------------------------
 We provide you with...
 
